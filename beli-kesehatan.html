@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beli Asuransi Kesehatan</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="kesehatan">
+    <header>
+        <h1>Formulir Asuransi Kesehatan</h1>
+    </header>
+
+    <main>
+        <form id="formKesehatan" class="form-box">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" required>
+
+            <label for="umur">Umur</label>
+            <input type="number" id="umur" min="0" required>
+
+            <label for="gender">Jenis Kelamin</label>
+            <select id="gender" required>
+                <option value="">Pilih</option>
+                <option value="Laki-laki">Laki-laki</option>
+                <option value="Perempuan">Perempuan</option>
+            </select>
+
+            <label for="plan">Paket Asuransi</label>
+            <select id="plan" required>
+                <option value="">Pilih Paket</option>
+                <option value="Basic">Rawat inap</option>
+                <option value="Silver">Rawat inap dan Rawat jalan</option>
+                <option value="Gold">Rawat inap, Rawat jalan dan Persalinan</option>
+            </select>
+
+            <label for="tambahan">Manfaat Tambahan</label>
+            <input type="checkbox" id="tambahan1" value="Dental"> Perawatan Gigi <br>
+            <input type="checkbox" id="tambahan2" value="Kacamata"> Kacamata <br>
+            <input type="checkbox" id="tambahan3" value="Checkup"> Medical Check-up <br>
+
+            <button type="submit">Hitung Premi</button>
+        </form>
+
+        <button type="button" id="checkoutKesehatanBtn" class="btn" style="display:none;">Lanjut ke Checkout</button>
+
+        <div id="hasilPremi" class="detail-box"></div>
+
+        <a href="home.html" class="btn-secondary">Kembali ke Home</a>
+    </main>
+
+    <footer>
+        <p>2025 Marketplace Asuransi</p>
+    </footer>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>

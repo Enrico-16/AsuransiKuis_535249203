@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beli Asuransi Jiwa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="jiwa">
+    <header>
+        <h1>Formulir Asuransi Jiwa</h1>
+    </header>
+
+    <main>
+        <form id="formJiwa" class="form-box">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" required>
+
+            <label for="umur">Umur</label>
+            <input type="number" id="umur" min="0" required>
+
+            <label for="gender">Jenis Kelamin</label>
+            <select id="gender" required>
+                <option value="">Pilih</option>
+                <option value="Laki-laki">Laki-laki</option>
+                <option value="Perempuan">Perempuan</option>
+            </select>
+
+            <label for="paket">Paket Asuransi</label>
+            <select id="paket" required>
+                <option value="">Pilih Paket</option>
+                <option value="Berjangka">Berjangka</option>
+                <option value="Seumur Hidup">Seumur Hidup</option>
+            </select>
+
+            <label for="tambahan">Tambahan Manfaat</label>
+            <input type="checkbox" id="tambahan1"> Penyakit Kritis <br>
+            <input type="checkbox" id="tambahan2"> Kecelakaan <br>
+            <input type="checkbox" id="tambahan3"> Rawat Inap Premium <br>
+
+            <button type="submit" class="btn">Hitung Premi</button>
+        </form>
+
+        <div id="hasilPremi" class="detail-box"></div>
+
+        <button id="checkoutJiwaBtn" class="btn" style="display:none;">
+            Lanjut ke Checkout
+        </button>
+
+        <a href="home.html" class="btn-secondary">Kembali ke Home</a>
+    </main>
+
+    <footer>
+        <p>2025 Marketplace Asuransi</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
